@@ -273,5 +273,8 @@
       "usb",
       "utf-8-validate"
     ]
+  },
+  "dependencies": {
+    "@openzeppelin/contracts-upgradeable": "^5.4.0"
   }
 }

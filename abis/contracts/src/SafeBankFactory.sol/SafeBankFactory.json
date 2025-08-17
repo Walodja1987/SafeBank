@@ -1,0 +1,17 @@
+[
+  "constructor(address)",
+  "error FailedDeployment()",
+  "error InsufficientBalance(uint256,uint256)",
+  "event SafeBankDeployed(address indexed,address indexed,address indexed,address,uint256,uint256,uint256,uint256)",
+  "event SafeBankDeployedDeterministic(address indexed,bytes32,address indexed,address indexed,address,uint256,uint256,uint256,uint256)",
+  "function DEFAULT_CANCEL_WINDOW_LENGTH_IN_SECONDS() view returns (uint256)",
+  "function DEFAULT_EMERGENCY_MODE_DURATION_IN_SECONDS() view returns (uint256)",
+  "function DEFAULT_EXECUTION_WINDOW_IN_SECONDS() view returns (uint256)",
+  "function DEFAULT_WITHDRAWAL_DELAY_IN_SECONDS() view returns (uint256)",
+  "function createSafeBank(address,address,address) returns (address)",
+  "function createSafeBankCustom(address,address,address,uint256,uint256,uint256,uint256) returns (address)",
+  "function createSafeBankDeterministic(bytes32,address,address,address) returns (address)",
+  "function createSafeBankDeterministicCustom(bytes32,address,address,address,uint256,uint256,uint256,uint256) returns (address)",
+  "function implementation() view returns (address)",
+  "function predictDeterministicAddress(bytes32) view returns (address)"
+]

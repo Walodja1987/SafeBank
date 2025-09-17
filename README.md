@@ -2,7 +2,7 @@
 
 # SafeBank: A Coercion- & Hack-Resistant Wallet
 
-The first self-custody wallet designed to withstand coercion, wallet compromise, and access loss.
+The first supervised, self-custodial wallet designed to withstand coercion, wallet compromise, and access loss.
 
 ## Problem
 
